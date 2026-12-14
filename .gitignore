@@ -1,0 +1,9 @@
+.DS_Store
+.build/
+.swiftpm/
+Package.resolved
+kotlin/.gradle/
+kotlin/build/
+kotlin/protocol/build/
+*.iml
+.idea/
