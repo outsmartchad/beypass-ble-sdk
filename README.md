@@ -1,6 +1,8 @@
 # beypass-ble-sdk
 
-Native **Swift** (iOS / macOS) and **Kotlin** (JVM / Android) Bluetooth Low Energy SDK, velocity-curve parser, macOS hardware probe CLI, and byte-level GATT protocol specification for the **Takara Tomy BeyBattle Pass** (`BX-09`, advertised as `BEYBLADE_TOOL01`).
+Native **Swift** (iOS / macOS) and **Kotlin** (JVM / Android) Bluetooth Low Energy SDK, velocity-curve parser, macOS hardware probe CLI, and byte-level GATT protocol specification for the **Takara Tomy Beybattle Pass** (`BX-09`, advertised as `BEYBLADE_TOOL01`).
+
+Looking for the **Rust** reverse-engineering workspace, local SQLite archive, and cross-platform CLI (`beypass`)? See **[`open-beybattle-pass`](https://github.com/outsmartchad/open-beybattle-pass)**.
 
 Extracted from production hardware code powering **[321GoShoot](https://outsmartchad.com/writing/2026-12-14-architecture-for-thirty-thousand-players)** across 30,000+ Beyblade X players — completely standalone with zero backend, cloud, or app-specific dependencies.
 
@@ -51,7 +53,7 @@ client.startScan()
 
 ### Run the macOS Hardware Probe
 
-Turn on your BeyBattle Pass and run:
+Turn on your Beybattle Pass and run:
 
 ```bash
 swift run beypass-probe
@@ -84,6 +86,7 @@ Read the full byte maps in [docs/PROTOCOL.md](docs/PROTOCOL.md).
 
 ## Related Open-Source Releases
 
+- **[open-beybattle-pass](https://github.com/outsmartchad/open-beybattle-pass)** — Pure-Rust reverse-engineering workspace (`beypass-protocol`, `beypass-analysis`, `beypass-link`, `beypass-store`, `beypass-cli`) for syncing, archiving to SQLite, and plotting live RPM curves locally.
 - **[beyblade-x-open-dataset](https://github.com/outsmartchad/beyblade-x-open-dataset)** — Open, schema-validated Beyblade X (`BX / UX / CX`) parts & releases dataset in EN, Cantonese, Traditional Chinese, and Japanese.
 - **[swift-kotlin-wire](https://github.com/outsmartchad/swift-kotlin-wire)** — Single-source Swift ↔ Kotlin ↔ TypeScript wire-contract codegen & compile-time 7-language `L.swift` / `strings.xml` localization toolkit.
 - **Engineering deep-dive** — [Architecture for Thirty Thousand Players](https://outsmartchad.com/writing/2026-12-14-architecture-for-thirty-thousand-players).

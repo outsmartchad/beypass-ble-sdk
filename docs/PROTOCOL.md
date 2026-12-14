@@ -1,6 +1,6 @@
-# Takara Tomy BeyBattle Pass (`BEYBLADE_TOOL01`) BLE Protocol Specification
+# Takara Tomy Beybattle Pass (`BEYBLADE_TOOL01`) BLE Protocol Specification
 
-> Independent, clean-room reverse-engineered documentation of the Bluetooth Low Energy GATT protocol spoken by the Takara Tomy BeyBattle Pass (BX-09). Not affiliated with or endorsed by Takara Tomy, Hasbro, or ADK Emotions.
+> Independent, clean-room reverse-engineered documentation of the Bluetooth Low Energy GATT protocol spoken by the Takara Tomy Beybattle Pass (`BX-09`). Not affiliated with or endorsed by Takara Tomy, Hasbro, or ADK Emotions. Also implemented as a 5-crate Rust workspace in [`open-beybattle-pass`](https://github.com/outsmartchad/open-beybattle-pass).
 
 ---
 
